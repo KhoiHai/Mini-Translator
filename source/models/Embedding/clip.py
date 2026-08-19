@@ -7,7 +7,7 @@ import open_clip
 from PIL import Image
 
 
-class CLIPS:
+class CLIP:
 
     def __init__(
         self,

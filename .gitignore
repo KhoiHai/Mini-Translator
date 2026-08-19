@@ -1,6 +1,9 @@
 venv/
 data/video
 data/keyframe
+data/vector
+data/metadata
+data/map-keyframes
 TransNetV2
 __pycache__
 source/models/TransNetV2/
